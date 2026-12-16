@@ -20,7 +20,7 @@ Full-stack Proof-of-Concept cloud platform built with **Golang**, **React + Vite
                       v
          [backend-go (Chi Modular Monolith)]
           ├── Auth (JWT HS256 + Redis Blacklist & Rate Limit)
-          ├── Wallet & QRIS Sandbox (Stage 3)
+          ├── Wallet & QRIS Sandbox (Sumopod API + Idempotent Webhook)
           ├── OpenAI-Compatible AI Gateway (Stage 4)
           └── Docker Container Runtime (Stage 5)
           /              |              \
@@ -30,5 +30,5 @@ Full-stack Proof-of-Concept cloud platform built with **Golang**, **React + Vite
 
 ## Delivery Roadmap
 
-- **Completed (Stages 0–2):** Infrastructure setup (`docker-compose.yml`), 6-table relational schema (`001_init.sql`), `/health` probes, JWT + Redis auth (`register`, `login`, `logout`, `me`), Orbit-inspired marketing showcase, galaxy login/register UI, and corporate dashboard shell, backed by GitHub Actions CI in both repositories.
-- **Next Stages (3–5):** Sumopod Managed Payment QRIS Sandbox + webhook verification, multi-provider free-tier AI Gateway (`/v1/chat/completions`), and Docker SDK container deployment with live logs.
+- **Completed (Stages 0–3):** Infrastructure setup (`docker-compose.yml`), 6-table relational schema (`001_init.sql`), `/health` probes, JWT + Redis auth (`register`, `login`, `logout`, `me`), atomic wallet ledger & QRIS top-up integration (Sumopod Managed Payment Sandbox + Svix/Token webhook verification + local dev simulator), Orbit-inspired marketing showcase, galaxy login/register UI, and corporate dashboard + wallet pages, backed by GitHub Actions CI in both repositories.
+- **Next Stages (4–5):** Multi-provider free-tier AI Gateway (`/v1/chat/completions`), and Docker SDK container deployment with live logs.
